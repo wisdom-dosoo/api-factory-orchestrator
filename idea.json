@@ -1,0 +1,32 @@
+[
+  {
+    "name": "SQLi-XSS-Scanner-API",
+    "description": "Scans code snippets for common security vulnerabilities (SQL Injection, XSS).",
+    "library": "bandit",
+    "endpoint": "/scan"
+  },
+  {
+    "name": "OpenAPI-Generator-API",
+    "description": "Converts a SQL database schema (CREATE TABLE statements) into a full OpenAPI 3.0 specification.",
+    "library": "sqlalchemy, pyyaml",
+    "endpoint": "/generate-spec"
+  },
+  {
+    "name": "CSS-to-Tailwind-Converter-API",
+    "description": "Converts raw CSS into Tailwind CSS classes.",
+    "library": "regex",
+    "endpoint": "/convert"
+  },
+  {
+    "name": "Code-Documentation-API",
+    "description": "Takes a Python function string and returns a Google-style docstring.",
+    "library": "openai (or a rule-based approach)",
+    "endpoint": "/generate-docstring"
+  },
+  {
+    "name": "JSON-Validator-Transformer-API",
+    "description": "Validates JSON against a schema and transforms it into a different structure.",
+    "library": "jsonschema",
+    "endpoint": "/transform"
+  }
+]
